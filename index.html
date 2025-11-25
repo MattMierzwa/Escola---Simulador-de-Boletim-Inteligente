@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de Boletim Escolar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Fonte estilo escrita à mão -->
+  <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="bg-particles"></canvas>
+  
+  <!-- Ícones escolares (SVG animados) -->
+  <div class="school-icons">
+    <span class="icon ruler"></span>
+    <span class="icon pencil"></span>
+    <span class="icon book"></span>
+    <span class="icon backpack"></span>
+  </div>
+  
+  <main class="boletim-container">
+    <header>
+      <h1>Simulador de Boletim Escolar</h1>
+      <button id="toggle-mode" title="Trocar modo claro/escuro">🌓</button>
+    </header>
+    
+    <form id="boletim-form" autocomplete="off">
+      <div id="disciplinas-list">
+        <!-- Disciplinas geradas via JS -->
+      </div>
+      <div class="boletim-actions">
+        <button type="button" id="add-disciplina">+ Adicionar Disciplina</button>
+        <button type="button" id="reset-tudo">Resetar Tudo</button>
+      </div>
+      <button type="submit" class="calcular-btn">Calcular Resultados</button>
+    </form>
+    
+    <section id="resultados-area" class="hidden">
+      <h2>Resultados</h2>
+      <div id="resultados-list">
+        <!-- Resultados por disciplina -->
+      </div>
+    </section>
+  </main>
+  
+  <!-- Áudios -->
+  <audio id="audio-click" src="sounds/click.wav" preload="auto"></audio>
+  <audio id="audio-digitar" src="sounds/digitar.wav" preload="auto"></audio>
+  <audio id="audio-aprovado" src="sounds/aprovado.wav" preload="auto"></audio>
+  <audio id="audio-reprovado" src="sounds/reprovado.wav" preload="auto"></audio>
+  <audio id="audio-erro" src="sounds/erro.wav" preload="auto"></audio>
+  
+  <script src="script.js"></script>
+</body>
+</html>
